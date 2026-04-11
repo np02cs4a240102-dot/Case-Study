@@ -1,12 +1,5 @@
 // script.js - General site utilities
 
-// Inventory Data (for any listing pages)
-const inventoryData = [
-    { material: 'Steel MS Plate', grade: 'IS 2062', location: 'Shree Hari Metals', stock: 32, maxStock: 50, price: 78450, distance: '2.4 km', type: 'steel', id: 1 },
-    { material: 'HDPE Granules', grade: 'Injection Grade', location: 'Eastern Polymer', stock: 18, maxStock: 40, price: 112300, distance: '5.1 km', type: 'polymer', id: 2 },
-    { material: 'Copper Wire Rod', grade: '8mm', location: 'Birat Copper Industries', stock: 45, maxStock: 60, price: 895200, distance: '3.8 km', type: 'copper', id: 3 },
-    { material: 'Industrial Solvent', grade: 'Methylene Chloride', location: 'Koshi Chemicals', stock: 12, maxStock: 25, price: 94300, distance: '7.2 km', type: 'chemical', id: 4 }
-];
 
 // Format currency
 function formatNPR(amount) {

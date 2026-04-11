@@ -1,0 +1,17 @@
+# Python virtual environment
+venv/
+ENV/
+env/
+
+# Django cache and database
+db.sqlite3
+*.pyc
+__pycache__/
+media/
+
+# IDE settings
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
